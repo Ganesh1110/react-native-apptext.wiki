@@ -1,4 +1,4 @@
-# 📦 Installation
+# 📘 Typography Guide
 
 Step-by-step installation instructions...
 
